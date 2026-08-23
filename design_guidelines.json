@@ -1,0 +1,42 @@
+{
+  "app_name": "Treatisonus",
+  "tagline": "Crafted Celebrations by Four Friends at SMR Vinay Iconia",
+  "app_type": "landing_page",
+  "theme": "light",
+  "archetype": "ORGANIC & EARTHY (Warm, intimate, handmade community brand)",
+  "typography": {
+    "heading_font": "Playfair Display",
+    "body_font": "Plus Jakarta Sans",
+    "mono_font": "JetBrains Mono"
+  },
+  "colors": {
+    "primary": "#8B5CF6",
+    "primary_hover": "#7C3AED",
+    "secondary": "#F59E0B",
+    "background": "#FAFAF7",
+    "surface": "#FFFFFF",
+    "card_bg": "#FFFFFF",
+    "border": "#E5E7EB",
+    "text_main": "#1F2937",
+    "text_muted": "#6B7280",
+    "whatsapp": "#25D366"
+  },
+  "image_urls": {
+    "hero_banner": "https://images.unsplash.com/photo-1629604037230-520e8273a468?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxzdW5zZXQlMjByb29mdG9wJTIwZ2V0JTIwdG9nZXRoZXIlMjBmcmllbmRzJTIwaGlnaCUyMHJpc2V8ZW58MHx8fHwxNzg3NDk1NTMwfDA&ixlib=rb-4.1.0&q=85",
+    "birthday_cake": "https://images.unsplash.com/photo-1464349153735-7db50ed83c84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwzfHxiaXJ0aGRheSUyMHBhcnR5JTIwY2VsZWJyYXRpb24lMjBjYWtlfGVufDB8fHx8MTc4NzQ5NTUzMHww&ixlib=rb-4.1.0&q=85",
+    "bakery_cake": "https://images.unsplash.com/photo-1577998474517-7eeeed4e448a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxob21lbWFkZSUyMGJha2VyeSUyMGNha2UlMjBnb3VybWV0fGVufDB8fHx8MTc4NzQ5NTUzMHww&ixlib=rb-4.1.0&q=85",
+    "live_music": "https://images.unsplash.com/photo-1614999098814-23c48ffa512d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxsaXZlJTIwbXVzaWMlMjBhY291c3RpYyUyMGdhdGhlcmluZyUyMGZyaWVuZHN8ZW58MHx8fHwxNzg3NDk1NTMwfDA&ixlib=rb-4.1.0&q=85",
+    "rooftop_gathering": "https://images.pexels.com/photos/18343399/pexels-photo-18343399.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "anniversary": "https://images.pexels.com/photos/32333371/pexels-photo-32333371.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  },
+  "key_features": [
+    "Landing page hero with WhatsApp direct CTA & Custom Quote modal",
+    "Celebration Categories (Birthday parties, Homemade cakes, Anniversaries, Get togethers, Live music, Catering)",
+    "Four Friends Story (Living in SMR Vinay Iconia with personal touch)",
+    "Custom Quote Package Pricing builder (No upfront price shock, tailored to society events)",
+    "Temporary Celebration Gallery with gorgeous photography",
+    "Interactive WhatsApp floating button & Direct booking modal with date picker and service selector",
+    "Testimonials & Society Neighbor reviews"
+  ],
+  "instructions_to_main_agent": "Implement a stunning, responsive landing page using React, Tailwind CSS, Lucide icons, and Sonner for toast notifications. Ensure all interactive elements have data-testid attributes for robust automated testing."
+}
