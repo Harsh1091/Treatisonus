@@ -1,0 +1,42 @@
+{
+  "summary": "Completed focused public API and browser regression testing for referral offers, testimonials, Celebration of the Week, WhatsApp CTAs, custom quote submission, and mobile layout.",
+  "backend_issues": {
+    "critical": [],
+    "minor": []
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [
+      {
+        "flow": "Referral WhatsApp share",
+        "issue": "Share message contains a hardcoded preview URL and hardcoded WhatsApp number in App.js; confirm these are intentional production values and move them to configuration before launch.",
+        "affected_selectors": ["[data-testid=share-referral-button]", "[data-testid=hero-whatsapp-button]"]
+      }
+    ],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_enquiries.py",
+    "/app/test_reports/pytest/pytest_results.xml"
+  ],
+  "action_items": [
+    "Confirm the Treatisonus WhatsApp business number and configure it rather than keeping it hardcoded.",
+    "Replace the hardcoded preview URL in the referral share message with the intended public destination/configuration."
+  ],
+  "critical_code_review_comments": [
+    "App.js hardcodes both the WhatsApp contact and preview-domain referral URL; this can misroute production referrals if deployment values differ."
+  ],
+  "updated_files": [
+    "/app/test_reports/iteration_2.json",
+    "/app/test_reports/pytest/pytest_results.xml"
+  ],
+  "success_rate": {
+    "backend": "100% (7/7)",
+    "frontend": "100% of executed checks"
+  },
+  "seed_data_creation": "Created TEST-prefixed enquiries through the public API and browser quote form; no seeded production data was modified.",
+  "retest_needed": true,
+  "should_call_test_agent_after_fix": true,
+  "context_for_next_testing_agent": "Referral code/copy/share, three sample labels, Celebration of the Week, hero WhatsApp, quote POST, mobile overflow, and console checks passed. Verify configured production WhatsApp number and referral destination after any changes.",
+  "rca of the issue": "App.js defines whatsappNumber as a literal and embeds https://party-at-home-1.preview.emergentagent.com in shareReferral. The browser intent therefore always targets those values regardless of deployment configuration."
+}

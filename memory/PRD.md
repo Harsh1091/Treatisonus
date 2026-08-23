@@ -1,3 +1,9 @@
+# Latest feature update
+- Added referral card with shareable code `ICONIA500`, ₹500 reward messaging, copy confirmation, and WhatsApp sharing using the current site origin.
+- Added three clearly labelled sample neighbour testimonials and a Celebration of the Week spotlight with WhatsApp nomination CTA.
+- Private enquiry inbox intentionally remains skipped until access requirements are chosen.
+- Brand system: Playfair Display headings, Plus Jakarta Sans body, DM Mono micro-labels; warm paper, terracotta, sage, dark olive, and muted neutral palette.
+
 # Treatisonus MVP
 
 ## Original problem statement
