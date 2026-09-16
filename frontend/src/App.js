@@ -6,6 +6,8 @@ import { Toaster, toast } from "sonner";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
+// Formspree endpoint (set this in Vercel as REACT_APP_FORMSPREE_URL)
+const FORMSPREE_URL = process.env.REACT_APP_FORMSPREE_URL || "";
 
 const whatsappNumber = "919518067879";
 const images = {
@@ -46,8 +48,22 @@ const Home = () => {
   const shareReferral = () => whatsapp(`A little celebration idea for you 🎉 Try Treatisonus for cakes, décor, catering and music in Iconia. Use my referral code ${referralCode} for ₹500 off your next celebration: ${window.location.origin}`);
   const submit = async (e) => {
     e.preventDefault();
-    try { await axios.post(`${API}/enquiries`, form); toast.success("Thanks! We’ll be in touch shortly."); setQuoteOpen(false); setForm({ name: "", phone: "", celebration: selected, date: "", guests: "", notes: "" }); }
-    catch { toast.error("Something went wrong. Please WhatsApp us directly."); }
+    try {
+      if (FORMSPREE_URL) {
+        await axios.post(FORMSPREE_URL, form, { headers: { Accept: 'application/json' } });
+      } else {
+        // Fallback: try backend if configured
+        await axios.post(`${API}/enquiries`, form);
+      }
+
+      toast.success("Thanks! We’ll be in touch shortly.");
+      setQuoteOpen(false);
+      setForm({ name: "", phone: "", celebration: selected, date: "", guests: "", notes: "" });
+    }
+    catch (err) {
+      console.error(err);
+      toast.error("Something went wrong. Please WhatsApp us directly.");
+    }
   };
 
   return (<>
